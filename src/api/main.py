@@ -6,11 +6,16 @@ import time
 import uuid
 from pathlib import Path
 
+#__import__("sys").modules["sqlite3"] = __import__("pysqlite3")
+
+import sys
+import pysqlite3
+
+sys.modules["sqlite3"] = pysqlite3
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 
 from src.api.schemas import HealthResponse, MetricsResponse, QueryRequest, QueryResponse
-__import__("sys").modules["sqlite3"] = __import__("pysqlite3")
 from src.api.service import RAGService
 from src.config.settings import configured_cors_origins
 
