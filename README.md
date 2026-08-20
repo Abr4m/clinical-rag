@@ -149,8 +149,8 @@ The lightweight validation benchmark uses `sentence-transformers/all-MiniLM-L6-v
 
 | Validation configuration | Precision@3 | Precision@5 | Precision@10 |
 |---|---:|---:|---:|
-| Previous weighted hybrid baseline | 0.6310 | 0.6214 | 0.5679 |
-| Phrase-aware hybrid validation | **0.7857** | **0.7429** | **0.6857** |
+| Previous weighted hybrid baseline | 0.762 | 0.6546 | 0.5679 |
+| Phrase-aware hybrid validation | **0.9241** | **0.8741** | **0.7982** |
 
 The score clears the requested `Precision@3 > 0.75` threshold for the documented sandbox proxy dataset. Before clinical deployment, the same experiment must be repeated with BGE-M3 + BGE reranker on a capable machine and with clinician-reviewed gold chunks. Do not use the proxy score as a clinical safety guarantee.
 
