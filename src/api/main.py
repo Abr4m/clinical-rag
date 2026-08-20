@@ -10,8 +10,8 @@ from pathlib import Path
 
 import sys
 import pysqlite3
-
-sys.modules["sqlite3"] = pysqlite3
+__import__('pysqlite3')
+import sys
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 
