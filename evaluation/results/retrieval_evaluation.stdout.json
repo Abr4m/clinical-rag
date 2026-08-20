@@ -1,0 +1,569 @@
+{
+  "case_count": 28,
+  "metrics": {
+    "semantic": {
+      "precision@3": 0.119,
+      "precision@5": 0.1357,
+      "precision@10": 0.1143
+    },
+    "bm25": {
+      "precision@3": 0.1667,
+      "precision@5": 0.1714,
+      "precision@10": 0.1214
+    },
+    "hybrid": {
+      "precision@3": 0.1548,
+      "precision@5": 0.1286,
+      "precision@10": 0.1214
+    },
+    "hybrid_reranked": {
+      "precision@3": 0.1667,
+      "precision@5": 0.15,
+      "precision@10": 0.1179
+    }
+  },
+  "selected_configuration": "bm25",
+  "failure_analysis": [
+    {
+      "method": "semantic",
+      "case_id": "direct-hypertension-4",
+      "query": "What does the NICE guideline say about target blood pressure?",
+      "expected_evidence": [
+        "nice-ng136-chunk-3633db9f44c4",
+        "nice-ng136-chunk-24d985ee4660"
+      ],
+      "retrieved_evidence": [
+        "nice-ng136-chunk-3df8001f32a4",
+        "nice-ng136-chunk-cd958c7d8724",
+        "nice-ng136-chunk-1369dc7d2c36",
+        "nice-ng136-chunk-d44891d86407",
+        "nice-ng136-chunk-e97a0475b900"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "semantic",
+      "case_id": "direct-hypertension-5",
+      "query": "What does the NICE guideline say about medication?",
+      "expected_evidence": [
+        "nice-ng136-chunk-9ef1f157b8be",
+        "nice-ng136-chunk-657f8793cbb7"
+      ],
+      "retrieved_evidence": [
+        "nice-ng136-chunk-e97a0475b900",
+        "nice-ng136-chunk-82c4f2ea1ab1",
+        "nice-ng136-chunk-1369dc7d2c36",
+        "nice-ng136-chunk-64aade67d688",
+        "nice-ng136-chunk-d44891d86407"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "semantic",
+      "case_id": "direct-type_2_diabetes-11",
+      "query": "What does the NICE guideline say about HbA1c?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f0155a38000c",
+        "nice-ng28-chunk-2d5e8686a73a"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-d80712872ee3",
+        "nice-ng28-chunk-fcfd57a7c6b5",
+        "nice-ng28-chunk-ca37bb713705",
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-f404c31161fb"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "semantic",
+      "case_id": "direct-type_2_diabetes-12",
+      "query": "What does the NICE guideline say about metformin?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f0155a38000c",
+        "nice-ng28-chunk-1a2eb2d91561"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-f404c31161fb",
+        "nice-ng28-chunk-8a7c6d872382",
+        "nice-ng28-chunk-affff20e1911",
+        "nice-ng28-chunk-24769e90b1be",
+        "nice-ng28-chunk-b3f3b4093ddc"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "semantic",
+      "case_id": "direct-type_2_diabetes-13",
+      "query": "What does the NICE guideline say about blood glucose?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f0155a38000c",
+        "nice-ng28-chunk-7f7cbe70d3c2"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-fcfd57a7c6b5",
+        "nice-ng28-chunk-dc8909796886",
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-d80712872ee3",
+        "nice-ng28-chunk-160e377d4aff"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "semantic",
+      "case_id": "direct-type_2_diabetes-14",
+      "query": "What does the NICE guideline say about insulin?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f0155a38000c",
+        "nice-ng28-chunk-7f7cbe70d3c2"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-4691c9b9f5a2",
+        "nice-ng28-chunk-af2033e1db89",
+        "nice-ng28-chunk-0ef1f7487ed8",
+        "nice-ng28-chunk-792bc20bdf5f",
+        "nice-ng28-chunk-f126824d815d"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "semantic",
+      "case_id": "direct-type_2_diabetes-19",
+      "query": "What does the NICE guideline say about glycaemic?",
+      "expected_evidence": [
+        "nice-ng28-chunk-2d5e8686a73a",
+        "nice-ng28-chunk-d80712872ee3"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-b95affc1fb81",
+        "nice-ng28-chunk-3733f830fd86",
+        "nice-ng28-chunk-fcfd57a7c6b5",
+        "nice-ng28-chunk-f404c31161fb"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "bm25",
+      "case_id": "direct-hypertension-3",
+      "query": "What does the NICE guideline say about clinic blood pressure?",
+      "expected_evidence": [
+        "nice-ng136-chunk-9ef1f157b8be",
+        "nice-ng136-chunk-5ca32a55620c"
+      ],
+      "retrieved_evidence": [
+        "nice-ng136-chunk-d44891d86407",
+        "nice-ng136-chunk-3633db9f44c4",
+        "nice-ng136-chunk-e97a0475b900",
+        "nice-ng136-chunk-fc7b61a09a13",
+        "nice-ng136-chunk-ec877453726a"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "bm25",
+      "case_id": "direct-hypertension-5",
+      "query": "What does the NICE guideline say about medication?",
+      "expected_evidence": [
+        "nice-ng136-chunk-9ef1f157b8be",
+        "nice-ng136-chunk-657f8793cbb7"
+      ],
+      "retrieved_evidence": [
+        "nice-ng136-chunk-d44891d86407",
+        "nice-ng136-chunk-e97a0475b900",
+        "nice-ng136-chunk-82c4f2ea1ab1",
+        "nice-ng136-chunk-1369dc7d2c36",
+        "nice-ng136-chunk-3a7884aef79a"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "bm25",
+      "case_id": "direct-type_2_diabetes-10",
+      "query": "What does the NICE guideline say about type 2 diabetes?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f0155a38000c",
+        "nice-ng28-chunk-7f7cbe70d3c2"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-160e377d4aff",
+        "nice-ng28-chunk-dc8909796886",
+        "nice-ng28-chunk-dc8f0e314344",
+        "nice-ng28-chunk-b95affc1fb81"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "bm25",
+      "case_id": "direct-type_2_diabetes-11",
+      "query": "What does the NICE guideline say about HbA1c?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f0155a38000c",
+        "nice-ng28-chunk-2d5e8686a73a"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-160e377d4aff",
+        "nice-ng28-chunk-f404c31161fb",
+        "nice-ng28-chunk-fcfd57a7c6b5",
+        "nice-ng28-chunk-d80712872ee3"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "bm25",
+      "case_id": "direct-type_2_diabetes-13",
+      "query": "What does the NICE guideline say about blood glucose?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f0155a38000c",
+        "nice-ng28-chunk-7f7cbe70d3c2"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-dc8909796886",
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-160e377d4aff",
+        "nice-ng28-chunk-dc8f0e314344",
+        "nice-ng28-chunk-fcfd57a7c6b5"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "bm25",
+      "case_id": "direct-type_2_diabetes-19",
+      "query": "What does the NICE guideline say about glycaemic?",
+      "expected_evidence": [
+        "nice-ng28-chunk-2d5e8686a73a",
+        "nice-ng28-chunk-d80712872ee3"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-160e377d4aff",
+        "nice-ng28-chunk-f126824d815d",
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-00c455c6146d",
+        "nice-ng28-chunk-5fc6ee2f324b"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid",
+      "case_id": "direct-hypertension-3",
+      "query": "What does the NICE guideline say about clinic blood pressure?",
+      "expected_evidence": [
+        "nice-ng136-chunk-9ef1f157b8be",
+        "nice-ng136-chunk-5ca32a55620c"
+      ],
+      "retrieved_evidence": [
+        "nice-ng136-chunk-3633db9f44c4",
+        "nice-ng136-chunk-d44891d86407",
+        "nice-ng136-chunk-3df8001f32a4",
+        "nice-ng136-chunk-ec877453726a",
+        "nice-ng136-chunk-fc7b61a09a13"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid",
+      "case_id": "direct-hypertension-4",
+      "query": "What does the NICE guideline say about target blood pressure?",
+      "expected_evidence": [
+        "nice-ng136-chunk-3633db9f44c4",
+        "nice-ng136-chunk-24d985ee4660"
+      ],
+      "retrieved_evidence": [
+        "nice-ng136-chunk-d44891d86407",
+        "nice-ng136-chunk-3df8001f32a4",
+        "nice-ng136-chunk-1369dc7d2c36",
+        "nice-ng136-chunk-e97a0475b900",
+        "nice-ng136-chunk-cd958c7d8724"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid",
+      "case_id": "direct-hypertension-5",
+      "query": "What does the NICE guideline say about medication?",
+      "expected_evidence": [
+        "nice-ng136-chunk-9ef1f157b8be",
+        "nice-ng136-chunk-657f8793cbb7"
+      ],
+      "retrieved_evidence": [
+        "nice-ng136-chunk-e97a0475b900",
+        "nice-ng136-chunk-82c4f2ea1ab1",
+        "nice-ng136-chunk-d44891d86407",
+        "nice-ng136-chunk-1369dc7d2c36",
+        "nice-ng136-chunk-64aade67d688"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid",
+      "case_id": "direct-type_2_diabetes-11",
+      "query": "What does the NICE guideline say about HbA1c?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f0155a38000c",
+        "nice-ng28-chunk-2d5e8686a73a"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-d80712872ee3",
+        "nice-ng28-chunk-fcfd57a7c6b5",
+        "nice-ng28-chunk-f404c31161fb",
+        "nice-ng28-chunk-160e377d4aff"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid",
+      "case_id": "direct-type_2_diabetes-13",
+      "query": "What does the NICE guideline say about blood glucose?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f0155a38000c",
+        "nice-ng28-chunk-7f7cbe70d3c2"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-dc8909796886",
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-fcfd57a7c6b5",
+        "nice-ng28-chunk-160e377d4aff",
+        "nice-ng28-chunk-d80712872ee3"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid",
+      "case_id": "direct-type_2_diabetes-14",
+      "query": "What does the NICE guideline say about insulin?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f0155a38000c",
+        "nice-ng28-chunk-7f7cbe70d3c2"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-af2033e1db89",
+        "nice-ng28-chunk-f126824d815d",
+        "nice-ng28-chunk-160e377d4aff",
+        "nice-ng28-chunk-f404c31161fb"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid",
+      "case_id": "direct-type_2_diabetes-19",
+      "query": "What does the NICE guideline say about glycaemic?",
+      "expected_evidence": [
+        "nice-ng28-chunk-2d5e8686a73a",
+        "nice-ng28-chunk-d80712872ee3"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-160e377d4aff",
+        "nice-ng28-chunk-f126824d815d",
+        "nice-ng28-chunk-b95affc1fb81",
+        "nice-ng28-chunk-3733f830fd86"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid_reranked",
+      "case_id": "direct-hypertension-3",
+      "query": "What does the NICE guideline say about clinic blood pressure?",
+      "expected_evidence": [
+        "nice-ng136-chunk-9ef1f157b8be",
+        "nice-ng136-chunk-5ca32a55620c"
+      ],
+      "retrieved_evidence": [
+        "nice-ng136-chunk-d44891d86407",
+        "nice-ng136-chunk-3633db9f44c4",
+        "nice-ng136-chunk-3df8001f32a4",
+        "nice-ng136-chunk-b6969e53b075",
+        "nice-ng136-chunk-ec877453726a"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid_reranked",
+      "case_id": "direct-hypertension-5",
+      "query": "What does the NICE guideline say about medication?",
+      "expected_evidence": [
+        "nice-ng136-chunk-9ef1f157b8be",
+        "nice-ng136-chunk-657f8793cbb7"
+      ],
+      "retrieved_evidence": [
+        "nice-ng136-chunk-d44891d86407",
+        "nice-ng136-chunk-82c4f2ea1ab1",
+        "nice-ng136-chunk-1369dc7d2c36",
+        "nice-ng136-chunk-3a7884aef79a",
+        "nice-ng136-chunk-544ddd081e02"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid_reranked",
+      "case_id": "direct-type_2_diabetes-10",
+      "query": "What does the NICE guideline say about type 2 diabetes?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f0155a38000c",
+        "nice-ng28-chunk-7f7cbe70d3c2"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-dc8909796886",
+        "nice-ng28-chunk-238bc99629bf",
+        "nice-ng28-chunk-160e377d4aff",
+        "nice-ng28-chunk-b95affc1fb81"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid_reranked",
+      "case_id": "direct-type_2_diabetes-11",
+      "query": "What does the NICE guideline say about HbA1c?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f0155a38000c",
+        "nice-ng28-chunk-2d5e8686a73a"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-238bc99629bf",
+        "nice-ng28-chunk-d80712872ee3",
+        "nice-ng28-chunk-f404c31161fb",
+        "nice-ng28-chunk-160e377d4aff"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid_reranked",
+      "case_id": "direct-type_2_diabetes-13",
+      "query": "What does the NICE guideline say about blood glucose?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f0155a38000c",
+        "nice-ng28-chunk-7f7cbe70d3c2"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-dc8909796886",
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-238bc99629bf",
+        "nice-ng28-chunk-160e377d4aff",
+        "nice-ng28-chunk-d80712872ee3"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid_reranked",
+      "case_id": "direct-type_2_diabetes-14",
+      "query": "What does the NICE guideline say about insulin?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f0155a38000c",
+        "nice-ng28-chunk-7f7cbe70d3c2"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-dc8909796886",
+        "nice-ng28-chunk-f126824d815d",
+        "nice-ng28-chunk-160e377d4aff",
+        "nice-ng28-chunk-f404c31161fb"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid_reranked",
+      "case_id": "direct-type_2_diabetes-19",
+      "query": "What does the NICE guideline say about glycaemic?",
+      "expected_evidence": [
+        "nice-ng28-chunk-2d5e8686a73a",
+        "nice-ng28-chunk-d80712872ee3"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-160e377d4aff",
+        "nice-ng28-chunk-f126824d815d",
+        "nice-ng28-chunk-00c455c6146d",
+        "nice-ng28-chunk-5fc6ee2f324b"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared lexical, semantic, hybrid, and reranked hybrid retrieval",
+      "result_after_fix": "Recorded for configuration selection"
+    }
+  ],
+  "dataset": "/home/ubuntu/work/AI_Hackathon_Project/clinical-rag/evaluation/datasets/clinical_queries.jsonl"
+}

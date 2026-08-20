@@ -1,0 +1,607 @@
+{
+  "valid": true,
+  "chunk_count": 74,
+  "guidelines": {
+    "NICE-NG28": 47,
+    "NICE-NG136": 27
+  },
+  "page_ranges": [
+    {
+      "chunk_id": "nice-ng28-chunk-f0155a38000c",
+      "guideline_id": "NICE-NG28",
+      "page_start": 1,
+      "page_end": 5,
+      "section": "Contents",
+      "recommendation_id": "1.1;1.2;1.3;1.4;1.5;1.6;1.7;1.8;1.9;1.10;1.11;1.12;1.13;1.14;1.15;1.16;1.17;1.18;1.19;1.20;1.21;1.22;1.23;1.24;1.25;1.26;1.27;1.28;1.29;1.30;1.31;1.32;1.33;1.34;1.35;1.36;1.37;1.38;1.39;1.40;1.41;1.42;1.43;1.44;1.45"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-7f7cbe70d3c2",
+      "guideline_id": "NICE-NG28",
+      "page_start": 5,
+      "page_end": 8,
+      "section": "Contents",
+      "recommendation_id": "1.45;1.1;1.1.1;1.1.2;1.1.3;1.1.4;1.11.3;1.1.5;1.2;1.2.1;1.2.2;1.2.3"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-2d5e8686a73a",
+      "guideline_id": "NICE-NG28",
+      "page_start": 8,
+      "page_end": 12,
+      "section": "Contents",
+      "recommendation_id": "1.2.3;1.2.4;1.2.5;1.2.6;1.2.7;1.3;1.3.1;1.3.2;1.3.3;1.3.4;1.3.5;1.3.6;1.3.7;1.3.8;1.3.9;1.3.10;1.4;1.4.1;1.5;1.5.1;1.5.2;1.5.3;1.5.4"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-ca37bb713705",
+      "guideline_id": "NICE-NG28",
+      "page_start": 12,
+      "page_end": 12,
+      "section": "Contents",
+      "recommendation_id": "1.5.4"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-d80712872ee3",
+      "guideline_id": "NICE-NG28",
+      "page_start": 12,
+      "page_end": 14,
+      "section": "53 mmol/mol (7.0%). [2015, amended 2026]",
+      "recommendation_id": "1.5.4;1.5.5;1.5.6;1.5.10;1.5.7;6.5;7.0;1.5.8;7.5;1.5.9;1.5.11;1.6;1.6.1;1.6.2;1.6.3"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-dc8909796886",
+      "guideline_id": "NICE-NG28",
+      "page_start": 14,
+      "page_end": 17,
+      "section": "53 mmol/mol (7.0%). [2015, amended 2026]",
+      "recommendation_id": "1.6.3;1.6.4;1.6.5;1.7;1.7.1;1.7.2;1.7.3;1.7.4;1.7.5;1.7.6;1.7.7;1.7.8;1.7.9;1.7.10"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-109ae6a77688",
+      "guideline_id": "NICE-NG28",
+      "page_start": 17,
+      "page_end": 18,
+      "section": "53 mmol/mol (7.0%). [2015, amended 2026]",
+      "recommendation_id": "1.7.10"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-bdaa64b700b9",
+      "guideline_id": "NICE-NG28",
+      "page_start": 18,
+      "page_end": 20,
+      "section": "53 mmol/mol (7.0%). [2015, amended 2026]",
+      "recommendation_id": "1.7.10"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-1a2eb2d91561",
+      "guideline_id": "NICE-NG28",
+      "page_start": 20,
+      "page_end": 23,
+      "section": "53 mmol/mol (7.0%). [2015, amended 2026]",
+      "recommendation_id": "1.7.10;1.8;1.8.1;1.9;1.9.1;1.9.2;1.9.3;1.73;1.9.4"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-bc60b75844f1",
+      "guideline_id": "NICE-NG28",
+      "page_start": 23,
+      "page_end": 26,
+      "section": "53 mmol/mol (7.0%). [2015, amended 2026]",
+      "recommendation_id": "1.9.4;1.9.5"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-742fea406eea",
+      "guideline_id": "NICE-NG28",
+      "page_start": 26,
+      "page_end": 30,
+      "section": "53 mmol/mol (7.0%). [2015, amended 2026]",
+      "recommendation_id": "1.9.5;1.10;1.10.1;1.11;1.11.1;1.11.2;1.12;1.12.1"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-355f297736a8",
+      "guideline_id": "NICE-NG28",
+      "page_start": 30,
+      "page_end": 34,
+      "section": "53 mmol/mol (7.0%). [2015, amended 2026]",
+      "recommendation_id": "1.12.1;1.13;1.13.1;1.13.2"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-011193bb5cc8",
+      "guideline_id": "NICE-NG28",
+      "page_start": 34,
+      "page_end": 36,
+      "section": "53 mmol/mol (7.0%). [2015, amended 2026]",
+      "recommendation_id": "1.13.2"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-b3f3b4093ddc",
+      "guideline_id": "NICE-NG28",
+      "page_start": 36,
+      "page_end": 39,
+      "section": "53 mmol/mol (7.0%). [2015, amended 2026]",
+      "recommendation_id": "1.13.2"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-8a7c6d872382",
+      "guideline_id": "NICE-NG28",
+      "page_start": 39,
+      "page_end": 42,
+      "section": "53 mmol/mol (7.0%). [2015, amended 2026]",
+      "recommendation_id": "1.13.2;1.14;1.14.1;1.14.2"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-affff20e1911",
+      "guideline_id": "NICE-NG28",
+      "page_start": 42,
+      "page_end": 46,
+      "section": "53 mmol/mol (7.0%). [2015, amended 2026]",
+      "recommendation_id": "1.14.2;1.15;1.15.1;1.15.2"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-722245603342",
+      "guideline_id": "NICE-NG28",
+      "page_start": 46,
+      "page_end": 48,
+      "section": "53 mmol/mol (7.0%). [2015, amended 2026]",
+      "recommendation_id": "1.15.2"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-6f96ea238f4a",
+      "guideline_id": "NICE-NG28",
+      "page_start": 48,
+      "page_end": 51,
+      "section": "53 mmol/mol (7.0%). [2015, amended 2026]",
+      "recommendation_id": "1.15.2;1.16;1.16.1;1.16.2"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-031000b1ab67",
+      "guideline_id": "NICE-NG28",
+      "page_start": 51,
+      "page_end": 53,
+      "section": "53 mmol/mol (7.0%). [2015, amended 2026]",
+      "recommendation_id": "1.16.2;1.16;1.16.1"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-28748e7dec8f",
+      "guideline_id": "NICE-NG28",
+      "page_start": 53,
+      "page_end": 55,
+      "section": "53 mmol/mol (7.0%). [2015, amended 2026]",
+      "recommendation_id": "1.16.1"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-f93a6b804ea3",
+      "guideline_id": "NICE-NG28",
+      "page_start": 55,
+      "page_end": 59,
+      "section": "53 mmol/mol (7.0%). [2015, amended 2026]",
+      "recommendation_id": "1.16.1;1.17;1.17.1;1.17.2"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-d81f3a46f40e",
+      "guideline_id": "NICE-NG28",
+      "page_start": 59,
+      "page_end": 61,
+      "section": "53 mmol/mol (7.0%). [2015, amended 2026]",
+      "recommendation_id": "1.17.2"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-f9a9087602a9",
+      "guideline_id": "NICE-NG28",
+      "page_start": 61,
+      "page_end": 64,
+      "section": "30 ml/min/1.73 m2",
+      "recommendation_id": "1.17.2;1.18;1.18.1;1.73;1.18.2;1.18.3;1.18.4;1.18.5"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-f404c31161fb",
+      "guideline_id": "NICE-NG28",
+      "page_start": 64,
+      "page_end": 69,
+      "section": "30 ml/min/1.73 m2",
+      "recommendation_id": "1.18.5;1.19;1.19.1;1.19.2;1.19.3;1.20;1.20.1;1.20.2"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-259b9ed24e9f",
+      "guideline_id": "NICE-NG28",
+      "page_start": 69,
+      "page_end": 72,
+      "section": "30 ml/min/1.73 m2",
+      "recommendation_id": "1.20.2;1.21;1.21.1;1.21.2;1.21.3"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-3733f830fd86",
+      "guideline_id": "NICE-NG28",
+      "page_start": 72,
+      "page_end": 75,
+      "section": "30 ml/min/1.73 m2",
+      "recommendation_id": "1.21.3;1.22;1.22.1;1.22.2;1.22.3;1.23;1.23.1"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-31491696a655",
+      "guideline_id": "NICE-NG28",
+      "page_start": 75,
+      "page_end": 77,
+      "section": "30 ml/min/1.73 m2",
+      "recommendation_id": "1.23.1;1.24;1.24.1;1.24.2;1.24.3;18.5;1.24.4;1.24.5;1.24.6"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-aba29e55a76f",
+      "guideline_id": "NICE-NG28",
+      "page_start": 77,
+      "page_end": 79,
+      "section": "30 ml/min/1.73 m2",
+      "recommendation_id": "1.24.6"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-6d534921aef2",
+      "guideline_id": "NICE-NG28",
+      "page_start": 79,
+      "page_end": 83,
+      "section": "30 ml/min/1.73 m2",
+      "recommendation_id": "1.24.6;1.25;1.25.1"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-af2033e1db89",
+      "guideline_id": "NICE-NG28",
+      "page_start": 83,
+      "page_end": 87,
+      "section": "30 ml/min/1.73 m2",
+      "recommendation_id": "1.25.1;1.26;1.26.1;1.27;1.27.1;1.27.2"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-792bc20bdf5f",
+      "guideline_id": "NICE-NG28",
+      "page_start": 87,
+      "page_end": 91,
+      "section": "30 ml/min/1.73 m2",
+      "recommendation_id": "1.27.2;1.27;1.27.1;1.28;1.28.1"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-5fc6ee2f324b",
+      "guideline_id": "NICE-NG28",
+      "page_start": 91,
+      "page_end": 94,
+      "section": "30 ml/min/1.73 m2",
+      "recommendation_id": "1.28.1;1.28;1.28.2;1.28.3"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-f126824d815d",
+      "guideline_id": "NICE-NG28",
+      "page_start": 94,
+      "page_end": 97,
+      "section": "30 ml/min/1.73 m2",
+      "recommendation_id": "1.28.3;1.29;1.29.1;1.29.2;1.29.3;1.29.4"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-00c455c6146d",
+      "guideline_id": "NICE-NG28",
+      "page_start": 97,
+      "page_end": 99,
+      "section": "30 ml/min/1.73 m2",
+      "recommendation_id": "1.29.4"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-a121a85f1c82",
+      "guideline_id": "NICE-NG28",
+      "page_start": 99,
+      "page_end": 103,
+      "section": "30 ml/min/1.73 m2",
+      "recommendation_id": "1.29.4;1.30;1.30.1;1.73"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-b9647d9e5613",
+      "guideline_id": "NICE-NG28",
+      "page_start": 103,
+      "page_end": 107,
+      "section": "30 ml/min/1.73 m2",
+      "recommendation_id": "1.73;1.31;1.31.1;1.31.2;1.32;1.32.1;1.32.2"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-4691c9b9f5a2",
+      "guideline_id": "NICE-NG28",
+      "page_start": 107,
+      "page_end": 110,
+      "section": "30 ml/min/1.73 m2",
+      "recommendation_id": "1.32.2;1.33;1.33.1;1.33.2;9.0;1.34;1.34.1;1.34.2"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-0ef1f7487ed8",
+      "guideline_id": "NICE-NG28",
+      "page_start": 110,
+      "page_end": 113,
+      "section": "30 ml/min/1.73 m2",
+      "recommendation_id": "1.34.2;1.35;1.35.1;1.35.2;1.35.3;1.35.4;1.36;1.36.1;1.37;1.37.1;1.37.2;1.37.3;1.37.4"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-238bc99629bf",
+      "guideline_id": "NICE-NG28",
+      "page_start": 113,
+      "page_end": 116,
+      "section": "30 ml/min/1.73 m2",
+      "recommendation_id": "1.37.4;1.38;1.38.1;1.38.2;1.38.3;1.38.4"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-031d666555a2",
+      "guideline_id": "NICE-NG28",
+      "page_start": 116,
+      "page_end": 119,
+      "section": "30 ml/min/1.73 m2",
+      "recommendation_id": "1.38.4;1.39;1.39.1;1.40;1.40.1;1.40.2;1.40.3;1.40.4;1.40.5;1.41;1.41.1;1.42;1.42.1;1.42.2;1.42.3;1.42.4;1.43;1.43.1;1.43.2;1.43.3;1.43.4;1.44;1.45;1.45.1;1.45.2"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-5ade073c02c9",
+      "guideline_id": "NICE-NG28",
+      "page_start": 119,
+      "page_end": 121,
+      "section": "30 ml/min/1.73 m2",
+      "recommendation_id": "1.45.2"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-b8497fa52f48",
+      "guideline_id": "NICE-NG28",
+      "page_start": 121,
+      "page_end": 122,
+      "section": "1 Treatment strategy for people with type 2 diabetes and frailty",
+      "recommendation_id": "1.45.2"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-b95affc1fb81",
+      "guideline_id": "NICE-NG28",
+      "page_start": 122,
+      "page_end": 123,
+      "section": "2 Access to SGLT-2 inhibitors",
+      "recommendation_id": "1.45.2"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-24769e90b1be",
+      "guideline_id": "NICE-NG28",
+      "page_start": 123,
+      "page_end": 125,
+      "section": "3 Treatments for people with early onset type 2 diabetes",
+      "recommendation_id": "1.45.2"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-fcfd57a7c6b5",
+      "guideline_id": "NICE-NG28",
+      "page_start": 125,
+      "page_end": 126,
+      "section": "5 Self-monitoring of blood glucose levels",
+      "recommendation_id": "1.45.2"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-160e377d4aff",
+      "guideline_id": "NICE-NG28",
+      "page_start": 126,
+      "page_end": 129,
+      "section": "6 Using routinely collected real-world data to assess the",
+      "recommendation_id": "1.45.2"
+    },
+    {
+      "chunk_id": "nice-ng28-chunk-dc8f0e314344",
+      "guideline_id": "NICE-NG28",
+      "page_start": 129,
+      "page_end": 131,
+      "section": "6 Using routinely collected real-world data to assess the",
+      "recommendation_id": "1.45.2;1.1.1"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-82c4f2ea1ab1",
+      "guideline_id": "NICE-NG136",
+      "page_start": 1,
+      "page_end": 4,
+      "section": "Contents",
+      "recommendation_id": "1.1;1.2;1.3;1.4;1.5"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-3a7884aef79a",
+      "guideline_id": "NICE-NG136",
+      "page_start": 4,
+      "page_end": 5,
+      "section": "Recommendations",
+      "recommendation_id": "1.5;1.1;1.1.1;1.1.2;1.1.3"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-9ef1f157b8be",
+      "guideline_id": "NICE-NG136",
+      "page_start": 5,
+      "page_end": 7,
+      "section": "1 minute. [2004, amended 2023]",
+      "recommendation_id": "1.1.3;1.1.4;1.1.5;1.1.6;1.1.7;1.1.8;1.2;1.2.1;1.2.2;1.2.3;1.2.4"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-d61b3da8e2b0",
+      "guideline_id": "NICE-NG136",
+      "page_start": 7,
+      "page_end": 10,
+      "section": "14 measurements taken during the person's usual waking hours to confirm a",
+      "recommendation_id": "1.2.4;1.2.5;1.3.3;1.2.6;1.2.7;1.2.8;1.2.9;1.2.10;1.2.11;1.2.12;1.2.13;1.3;1.3.1;1.3.2;1.4"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-562325d1d5a9",
+      "guideline_id": "NICE-NG136",
+      "page_start": 10,
+      "page_end": 13,
+      "section": "14 measurements taken during the person's usual waking hours to confirm a",
+      "recommendation_id": "1.4;1.4.1;1.4.2;1.4.3;1.4.4;1.4.5;1.4.6;1.4.7;1.4.8;1.4.9;1.4.10;1.4.11;1.4.12;1.4.13;1.4.14"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-dc113ba8561c",
+      "guideline_id": "NICE-NG136",
+      "page_start": 13,
+      "page_end": 16,
+      "section": "14 measurements taken during the person's usual waking hours to confirm a",
+      "recommendation_id": "1.4.14;1.4.20;1.4.21;1.4.15;1.4.16;1.1.5;1.1.7;1.4.17;1.4.18;1.2.8;1.4.19;1.4.22;1.2.6;1.2.7"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-7fcfbde53822",
+      "guideline_id": "NICE-NG136",
+      "page_start": 16,
+      "page_end": 17,
+      "section": "14 measurements taken during the person's usual waking hours to confirm a",
+      "recommendation_id": "1.2.7;1.4.23;1.4.24;1.4.25"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-b452f8400286",
+      "guideline_id": "NICE-NG136",
+      "page_start": 17,
+      "page_end": 20,
+      "section": "160 mmHg or more) the same treatment as people with both raised systolic and",
+      "recommendation_id": "1.4.25;1.4.26;1.4.27;1.4.28;1.4.29;1.4.30;1.4.31;1.4.32;1.4.33;1.4.34;1.4.35;1.4.36;1.4.37;1.4.38"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-a1f5487f8dd1",
+      "guideline_id": "NICE-NG136",
+      "page_start": 20,
+      "page_end": 22,
+      "section": "160 mmHg or more) the same treatment as people with both raised systolic and",
+      "recommendation_id": "1.4.38;1.4.39;1.4.40;1.4.41;1.4.42;1.4.43;1.4.44;1.4.45;1.4.30;1.4.46;1.4.47"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-fc3394a25afd",
+      "guideline_id": "NICE-NG136",
+      "page_start": 22,
+      "page_end": 24,
+      "section": "1 month of starting treatment and repeat as needed thereafter. [2019]",
+      "recommendation_id": "1.4.47;1.4.48;1.4.49;4.5;1.4.50;1.4.51;1.4.52;1.5;1.5.1;1.5.2;1.3.3;1.2.6;1.2.7;1.5.3"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-ff48c1ce2fa3",
+      "guideline_id": "NICE-NG136",
+      "page_start": 24,
+      "page_end": 26,
+      "section": "120 mmHg) with signs of retinal haemorrhage and/or papilloedema (swelling of the optic",
+      "recommendation_id": "1.5.3"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-909ccfa81de5",
+      "guideline_id": "NICE-NG136",
+      "page_start": 26,
+      "page_end": 27,
+      "section": "2 Thresholds for interventions in adults aged under 40",
+      "recommendation_id": "1.5.3"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-1a0ea48accac",
+      "guideline_id": "NICE-NG136",
+      "page_start": 27,
+      "page_end": 28,
+      "section": "5 Relaxation therapies",
+      "recommendation_id": "1.5.3"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-8f3fd3515f5f",
+      "guideline_id": "NICE-NG136",
+      "page_start": 28,
+      "page_end": 30,
+      "section": "8 Blood pressure targets for people with prior ischaemic or",
+      "recommendation_id": "1.5.3"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-d44891d86407",
+      "guideline_id": "NICE-NG136",
+      "page_start": 30,
+      "page_end": 32,
+      "section": "15 mmHg would be more suitable than 20 mmHg, which was specified in the 2011",
+      "recommendation_id": "1.5.3;1.2.1;1.2.5;1.2.8"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-afc779687820",
+      "guideline_id": "NICE-NG136",
+      "page_start": 32,
+      "page_end": 32,
+      "section": "15 mmHg would be more suitable than 20 mmHg, which was specified in the 2011",
+      "recommendation_id": "1.2.8"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-040a4abac152",
+      "guideline_id": "NICE-NG136",
+      "page_start": 32,
+      "page_end": 34,
+      "section": "2011 recommendation advised that people may try them as part of their treatment to",
+      "recommendation_id": "1.2.8;1.4.9;1.4.14"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-1bb5ed9c4e02",
+      "guideline_id": "NICE-NG136",
+      "page_start": 34,
+      "page_end": 36,
+      "section": "2011 recommendation advised that people may try them as part of their treatment to",
+      "recommendation_id": "1.4.14"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-a0417dd69ab0",
+      "guideline_id": "NICE-NG136",
+      "page_start": 36,
+      "page_end": 37,
+      "section": "2011 recommendation advised that people may try them as part of their treatment to",
+      "recommendation_id": "1.4.14"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-19c209773fe9",
+      "guideline_id": "NICE-NG136",
+      "page_start": 37,
+      "page_end": 38,
+      "section": "140 mmHg in people with primary hypertension without type 2 diabetes. Although the",
+      "recommendation_id": "1.4.14"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-1283a841351b",
+      "guideline_id": "NICE-NG136",
+      "page_start": 38,
+      "page_end": 40,
+      "section": "140 mmHg might have a much lower blood pressure when standing and be at an increased",
+      "recommendation_id": "1.4.14;1.4.23"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-c35070704c3a",
+      "guideline_id": "NICE-NG136",
+      "page_start": 40,
+      "page_end": 42,
+      "section": "140 mmHg might have a much lower blood pressure when standing and be at an increased",
+      "recommendation_id": "1.4.23;1.4.31;1.4.32;1.4.39"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-e8354f4a5cf9",
+      "guideline_id": "NICE-NG136",
+      "page_start": 42,
+      "page_end": 44,
+      "section": "140 mmHg might have a much lower blood pressure when standing and be at an increased",
+      "recommendation_id": "1.4.39;1.4.40;1.4.45;1.4.46;1.4.52"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-128fac5057fc",
+      "guideline_id": "NICE-NG136",
+      "page_start": 44,
+      "page_end": 46,
+      "section": "140 mmHg might have a much lower blood pressure when standing and be at an increased",
+      "recommendation_id": "1.4.52;1.5.1;1.5.3"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-a03d000be81e",
+      "guideline_id": "NICE-NG136",
+      "page_start": 46,
+      "page_end": 47,
+      "section": "140 mmHg might have a much lower blood pressure when standing and be at an increased",
+      "recommendation_id": "1.5.3"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-1369dc7d2c36",
+      "guideline_id": "NICE-NG136",
+      "page_start": 47,
+      "page_end": 50,
+      "section": "2019 update",
+      "recommendation_id": "1.5.3;13.5;2.1"
+    },
+    {
+      "chunk_id": "nice-ng136-chunk-544ddd081e02",
+      "guideline_id": "NICE-NG136",
+      "page_start": 50,
+      "page_end": 52,
+      "section": "2019 update",
+      "recommendation_id": "2.1;1.2.11;1.1.5;1.1.6;1.4.16;1.1.7;1.1.8;1.2.12;1.4.24;1.4;1.4.26;1.5.1;1.4.17;1.4.13"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "chunk_count": 74,
+    "errors": {}
+  }
+}

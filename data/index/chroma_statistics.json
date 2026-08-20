@@ -1,0 +1,9 @@
+{
+  "collection": "nice_clinical_guidelines",
+  "persist_path": "/home/ubuntu/clinical-rag-work/clinical-rag-react-fastapi-fullstack/clinical-rag-fullstack-source/backend/data/index/chroma",
+  "count": 74,
+  "upserted": 74,
+  "embedding_model": "BAAI/bge-m3",
+  "embedding_mode": "bge-m3-dense",
+  "embedding_dimension": 1024
+}

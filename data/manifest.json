@@ -1,0 +1,28 @@
+{
+  "guidelines": [
+    {
+      "guideline_id": "NICE-NG28",
+      "organization": "NICE",
+      "disease": "type_2_diabetes",
+      "clinical_scope": "adult_type_2_diabetes",
+      "title": "Type 2 diabetes in adults: management",
+      "document_id": "nice-ng28-2026",
+      "filename": "NG28.pdf",
+      "publication_date": "2015-12-02",
+      "last_updated": "2026-02-18",
+      "source_url": "https://www.nice.org.uk/guidance/ng28"
+    },
+    {
+      "guideline_id": "NICE-NG136",
+      "organization": "NICE",
+      "disease": "hypertension",
+      "clinical_scope": "adult_hypertension",
+      "title": "Hypertension in adults: diagnosis and management",
+      "document_id": "nice-ng136-2026",
+      "filename": "NG136.pdf",
+      "publication_date": "2019-08-28",
+      "last_updated": "2026-02-26",
+      "source_url": "https://www.nice.org.uk/guidance/ng136"
+    }
+  ]
+}

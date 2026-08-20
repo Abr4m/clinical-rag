@@ -1,0 +1,81 @@
+flowchart TD
+  subgraph P1[PHASE 1 — INGESTION & TRACEABILITY]
+    A[NICE NG28 + NG136 PDFs]
+    B[PDF extraction]
+    C[Page preservation]
+    D[Cleaning]
+    E[Section detection]
+    F[Subsection detection]
+    G[Recommendation detection]
+    H[Clinical-aware chunking]
+    I[Chunk metadata validation]
+    J[Manifest validation]
+    K[Deterministic IDs + source hashes]
+    L[JSONL output]
+    M[Traceability report]
+    A --> B --> C --> D --> E --> F --> G --> H --> I --> J --> K --> L --> M
+  end
+
+  subgraph P2[PHASE 2 — RETRIEVAL & OPTIMIZATION]
+    N[Canonical chunks]
+    O[BAAI/bge-m3 embeddings]
+    P[Persistent ChromaDB collection]
+    Q[Semantic retrieval]
+    R[BM25 retrieval]
+    S[Weighted hybrid fusion]
+    T[BAAI/bge-reranker-v2-m3 reranking]
+    U[Top-K experiments]
+    V[Evaluation dataset + gold evidence]
+    W[Precision@3/@5/@10]
+    X[Failure analysis]
+    Y[Best retrieval configuration]
+    N --> O --> P --> Q
+    N --> R
+    Q --> S
+    R --> S
+    S --> T --> U --> W
+    V --> U
+    U --> X --> Y
+  end
+
+  subgraph P3[PHASE 3 — GROUNDED GENERATION & SAFETY]
+    Z[User query]
+    AA[Risk classification]
+    AB[Selected retrieval]
+    AC[Retrieval confidence]
+    AD[Evidence sufficiency]
+    AE[Ollama/Qwen or Groq grounded LLM]
+    AF[Evidence-only fallback]
+    AG[Claim verification]
+    AH[Citation validation]
+    AI[Safety decision]
+    AJ[Answer OR refusal]
+    Z --> AA --> AB --> AC --> AD
+    AD --> AE
+    AD --> AF
+    AE --> AG
+    AF --> AG
+    AG --> AH --> AI --> AJ
+  end
+
+  subgraph P4[PHASE 4 — APPLICATION & DELIVERY]
+    AK[React frontend]
+    AL[Evidence Panel]
+    AM[Grounded clinical answer]
+    AN[Safe refusal]
+    AO[Citation validation display]
+    AP[Evaluation dashboard]
+    AQ[Failure analysis]
+    AR[End-to-end tests]
+    AS[Documentation + live demo]
+    AK --> AL --> AM
+    AL --> AN
+    AM --> AO
+    AN --> AO
+    AP --> AQ --> AR --> AS
+  end
+
+  M --> N
+  Y --> AB
+  AJ --> AL
+  AJ --> AM

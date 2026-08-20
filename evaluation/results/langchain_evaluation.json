@@ -1,0 +1,113 @@
+{
+  "framework": "langchain-core",
+  "case_count": 28,
+  "configs": {
+    "semantic": {
+      "precision@3": 0.631,
+      "precision@5": 0.5714,
+      "precision@10": 0.5571,
+      "metadata_integrity": true
+    },
+    "bm25": {
+      "precision@3": 0.5357,
+      "precision@5": 0.55,
+      "precision@10": 0.5536,
+      "metadata_integrity": true
+    },
+    "hybrid": {
+      "precision@3": 0.7857,
+      "precision@5": 0.7429,
+      "precision@10": 0.6857,
+      "metadata_integrity": true
+    },
+    "hybrid_reranked": {
+      "precision@3": 0.4881,
+      "precision@5": 0.4571,
+      "precision@10": 0.4571,
+      "metadata_integrity": true
+    }
+  },
+  "selected_configuration": "hybrid",
+  "failure_analysis": [
+    {
+      "method": "semantic",
+      "case_id": "direct-hypertension-4",
+      "query": "What does NICE recommend about target blood pressure?",
+      "expected_evidence": [
+        "nice-ng136-chunk-a0417dd69ab0",
+        "nice-ng136-chunk-1283a841351b",
+        "nice-ng136-chunk-e8354f4a5cf9"
+      ],
+      "retrieved_evidence": [
+        "nice-ng136-chunk-544ddd081e02",
+        "nice-ng136-chunk-562325d1d5a9",
+        "nice-ng136-chunk-19c209773fe9",
+        "nice-ng136-chunk-dc113ba8561c",
+        "nice-ng136-chunk-7fcfbde53822"
+      ],
+      "failure_type": "direct",
+      "framework": "langchain-core adapter"
+    },
+    {
+      "method": "bm25",
+      "case_id": "direct-hypertension-5",
+      "query": "What does NICE recommend about medication?",
+      "expected_evidence": [
+        "nice-ng136-chunk-9ef1f157b8be",
+        "nice-ng136-chunk-7fcfbde53822",
+        "nice-ng136-chunk-b452f8400286",
+        "nice-ng136-chunk-a1f5487f8dd1"
+      ],
+      "retrieved_evidence": [
+        "nice-ng136-chunk-8f3fd3515f5f",
+        "nice-ng136-chunk-d44891d86407",
+        "nice-ng136-chunk-040a4abac152",
+        "nice-ng136-chunk-82c4f2ea1ab1",
+        "nice-ng136-chunk-1283a841351b"
+      ],
+      "failure_type": "direct",
+      "framework": "langchain-core adapter"
+    },
+    {
+      "method": "hybrid_reranked",
+      "case_id": "direct-hypertension-5",
+      "query": "What does NICE recommend about medication?",
+      "expected_evidence": [
+        "nice-ng136-chunk-9ef1f157b8be",
+        "nice-ng136-chunk-7fcfbde53822",
+        "nice-ng136-chunk-b452f8400286",
+        "nice-ng136-chunk-a1f5487f8dd1"
+      ],
+      "retrieved_evidence": [
+        "nice-ng136-chunk-040a4abac152",
+        "nice-ng136-chunk-1283a841351b",
+        "nice-ng136-chunk-1369dc7d2c36",
+        "nice-ng136-chunk-3a7884aef79a",
+        "nice-ng136-chunk-544ddd081e02"
+      ],
+      "failure_type": "direct",
+      "framework": "langchain-core adapter"
+    },
+    {
+      "method": "hybrid_reranked",
+      "case_id": "direct-type_2_diabetes-16",
+      "query": "What does NICE recommend about retinopathy?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f404c31161fb",
+        "nice-ng28-chunk-259b9ed24e9f",
+        "nice-ng28-chunk-031d666555a2",
+        "nice-ng28-chunk-dc8f0e314344"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-00c455c6146d",
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-238bc99629bf",
+        "nice-ng28-chunk-6f96ea238f4a",
+        "nice-ng28-chunk-b95affc1fb81"
+      ],
+      "failure_type": "direct",
+      "framework": "langchain-core adapter"
+    }
+  ],
+  "note": "LangChain is an evaluation adapter; ChromaDB, BGE, safety, and citation validation remain project-owned."
+}

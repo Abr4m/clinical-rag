@@ -1,0 +1,389 @@
+{
+  "case_count": 28,
+  "metrics": {
+    "semantic": {
+      "precision@3": 0.631,
+      "precision@5": 0.5714,
+      "precision@10": 0.5571
+    },
+    "bm25": {
+      "precision@3": 0.5357,
+      "precision@5": 0.55,
+      "precision@10": 0.5536
+    },
+    "hybrid_w0.30": {
+      "precision@3": 0.7857,
+      "precision@5": 0.7429,
+      "precision@10": 0.6857
+    },
+    "hybrid_w0.40": {
+      "precision@3": 0.7857,
+      "precision@5": 0.7429,
+      "precision@10": 0.6857
+    },
+    "hybrid_w0.50": {
+      "precision@3": 0.7857,
+      "precision@5": 0.7429,
+      "precision@10": 0.6857
+    },
+    "hybrid_w0.60": {
+      "precision@3": 0.7857,
+      "precision@5": 0.7429,
+      "precision@10": 0.6857
+    },
+    "hybrid_w0.70": {
+      "precision@3": 0.7857,
+      "precision@5": 0.7429,
+      "precision@10": 0.6857
+    },
+    "hybrid_w0.80": {
+      "precision@3": 0.7857,
+      "precision@5": 0.7429,
+      "precision@10": 0.6857
+    },
+    "hybrid_w0.30_reranked": {
+      "precision@3": 0.4881,
+      "precision@5": 0.4571,
+      "precision@10": 0.4571
+    },
+    "hybrid_w0.40_reranked": {
+      "precision@3": 0.4881,
+      "precision@5": 0.4571,
+      "precision@10": 0.4571
+    },
+    "hybrid_w0.50_reranked": {
+      "precision@3": 0.4881,
+      "precision@5": 0.4571,
+      "precision@10": 0.4571
+    },
+    "hybrid_w0.60_reranked": {
+      "precision@3": 0.4881,
+      "precision@5": 0.4571,
+      "precision@10": 0.4571
+    },
+    "hybrid_w0.70_reranked": {
+      "precision@3": 0.4881,
+      "precision@5": 0.4571,
+      "precision@10": 0.4571
+    },
+    "hybrid_w0.80_reranked": {
+      "precision@3": 0.4881,
+      "precision@5": 0.4571,
+      "precision@10": 0.4571
+    }
+  },
+  "selected_configuration": "hybrid_w0.30",
+  "vector_store": "ChromaDB",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "failure_analysis": [
+    {
+      "method": "semantic",
+      "case_id": "direct-hypertension-4",
+      "query": "What does NICE recommend about target blood pressure?",
+      "expected_evidence": [
+        "nice-ng136-chunk-a0417dd69ab0",
+        "nice-ng136-chunk-1283a841351b",
+        "nice-ng136-chunk-e8354f4a5cf9"
+      ],
+      "retrieved_evidence": [
+        "nice-ng136-chunk-544ddd081e02",
+        "nice-ng136-chunk-562325d1d5a9",
+        "nice-ng136-chunk-19c209773fe9",
+        "nice-ng136-chunk-dc113ba8561c",
+        "nice-ng136-chunk-7fcfbde53822"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared Chroma semantic retrieval, BM25, weighted hybrid fusion, and weighted reranked hybrid",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "bm25",
+      "case_id": "direct-hypertension-5",
+      "query": "What does NICE recommend about medication?",
+      "expected_evidence": [
+        "nice-ng136-chunk-9ef1f157b8be",
+        "nice-ng136-chunk-7fcfbde53822",
+        "nice-ng136-chunk-b452f8400286",
+        "nice-ng136-chunk-a1f5487f8dd1"
+      ],
+      "retrieved_evidence": [
+        "nice-ng136-chunk-8f3fd3515f5f",
+        "nice-ng136-chunk-d44891d86407",
+        "nice-ng136-chunk-040a4abac152",
+        "nice-ng136-chunk-82c4f2ea1ab1",
+        "nice-ng136-chunk-1283a841351b"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared Chroma semantic retrieval, BM25, weighted hybrid fusion, and weighted reranked hybrid",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid_w0.30_reranked",
+      "case_id": "direct-hypertension-5",
+      "query": "What does NICE recommend about medication?",
+      "expected_evidence": [
+        "nice-ng136-chunk-9ef1f157b8be",
+        "nice-ng136-chunk-7fcfbde53822",
+        "nice-ng136-chunk-b452f8400286",
+        "nice-ng136-chunk-a1f5487f8dd1"
+      ],
+      "retrieved_evidence": [
+        "nice-ng136-chunk-040a4abac152",
+        "nice-ng136-chunk-1283a841351b",
+        "nice-ng136-chunk-1369dc7d2c36",
+        "nice-ng136-chunk-3a7884aef79a",
+        "nice-ng136-chunk-544ddd081e02"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared Chroma semantic retrieval, BM25, weighted hybrid fusion, and weighted reranked hybrid",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid_w0.30_reranked",
+      "case_id": "direct-type_2_diabetes-16",
+      "query": "What does NICE recommend about retinopathy?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f404c31161fb",
+        "nice-ng28-chunk-259b9ed24e9f",
+        "nice-ng28-chunk-031d666555a2",
+        "nice-ng28-chunk-dc8f0e314344"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-00c455c6146d",
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-238bc99629bf",
+        "nice-ng28-chunk-6f96ea238f4a",
+        "nice-ng28-chunk-b95affc1fb81"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared Chroma semantic retrieval, BM25, weighted hybrid fusion, and weighted reranked hybrid",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid_w0.40_reranked",
+      "case_id": "direct-hypertension-5",
+      "query": "What does NICE recommend about medication?",
+      "expected_evidence": [
+        "nice-ng136-chunk-9ef1f157b8be",
+        "nice-ng136-chunk-7fcfbde53822",
+        "nice-ng136-chunk-b452f8400286",
+        "nice-ng136-chunk-a1f5487f8dd1"
+      ],
+      "retrieved_evidence": [
+        "nice-ng136-chunk-040a4abac152",
+        "nice-ng136-chunk-1283a841351b",
+        "nice-ng136-chunk-1369dc7d2c36",
+        "nice-ng136-chunk-3a7884aef79a",
+        "nice-ng136-chunk-544ddd081e02"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared Chroma semantic retrieval, BM25, weighted hybrid fusion, and weighted reranked hybrid",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid_w0.40_reranked",
+      "case_id": "direct-type_2_diabetes-16",
+      "query": "What does NICE recommend about retinopathy?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f404c31161fb",
+        "nice-ng28-chunk-259b9ed24e9f",
+        "nice-ng28-chunk-031d666555a2",
+        "nice-ng28-chunk-dc8f0e314344"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-00c455c6146d",
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-238bc99629bf",
+        "nice-ng28-chunk-6f96ea238f4a",
+        "nice-ng28-chunk-b95affc1fb81"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared Chroma semantic retrieval, BM25, weighted hybrid fusion, and weighted reranked hybrid",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid_w0.50_reranked",
+      "case_id": "direct-hypertension-5",
+      "query": "What does NICE recommend about medication?",
+      "expected_evidence": [
+        "nice-ng136-chunk-9ef1f157b8be",
+        "nice-ng136-chunk-7fcfbde53822",
+        "nice-ng136-chunk-b452f8400286",
+        "nice-ng136-chunk-a1f5487f8dd1"
+      ],
+      "retrieved_evidence": [
+        "nice-ng136-chunk-040a4abac152",
+        "nice-ng136-chunk-1283a841351b",
+        "nice-ng136-chunk-1369dc7d2c36",
+        "nice-ng136-chunk-3a7884aef79a",
+        "nice-ng136-chunk-544ddd081e02"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared Chroma semantic retrieval, BM25, weighted hybrid fusion, and weighted reranked hybrid",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid_w0.50_reranked",
+      "case_id": "direct-type_2_diabetes-16",
+      "query": "What does NICE recommend about retinopathy?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f404c31161fb",
+        "nice-ng28-chunk-259b9ed24e9f",
+        "nice-ng28-chunk-031d666555a2",
+        "nice-ng28-chunk-dc8f0e314344"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-00c455c6146d",
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-238bc99629bf",
+        "nice-ng28-chunk-6f96ea238f4a",
+        "nice-ng28-chunk-b95affc1fb81"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared Chroma semantic retrieval, BM25, weighted hybrid fusion, and weighted reranked hybrid",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid_w0.60_reranked",
+      "case_id": "direct-hypertension-5",
+      "query": "What does NICE recommend about medication?",
+      "expected_evidence": [
+        "nice-ng136-chunk-9ef1f157b8be",
+        "nice-ng136-chunk-7fcfbde53822",
+        "nice-ng136-chunk-b452f8400286",
+        "nice-ng136-chunk-a1f5487f8dd1"
+      ],
+      "retrieved_evidence": [
+        "nice-ng136-chunk-040a4abac152",
+        "nice-ng136-chunk-1283a841351b",
+        "nice-ng136-chunk-1369dc7d2c36",
+        "nice-ng136-chunk-3a7884aef79a",
+        "nice-ng136-chunk-544ddd081e02"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared Chroma semantic retrieval, BM25, weighted hybrid fusion, and weighted reranked hybrid",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid_w0.60_reranked",
+      "case_id": "direct-type_2_diabetes-16",
+      "query": "What does NICE recommend about retinopathy?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f404c31161fb",
+        "nice-ng28-chunk-259b9ed24e9f",
+        "nice-ng28-chunk-031d666555a2",
+        "nice-ng28-chunk-dc8f0e314344"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-00c455c6146d",
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-238bc99629bf",
+        "nice-ng28-chunk-6f96ea238f4a",
+        "nice-ng28-chunk-b95affc1fb81"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared Chroma semantic retrieval, BM25, weighted hybrid fusion, and weighted reranked hybrid",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid_w0.70_reranked",
+      "case_id": "direct-hypertension-5",
+      "query": "What does NICE recommend about medication?",
+      "expected_evidence": [
+        "nice-ng136-chunk-9ef1f157b8be",
+        "nice-ng136-chunk-7fcfbde53822",
+        "nice-ng136-chunk-b452f8400286",
+        "nice-ng136-chunk-a1f5487f8dd1"
+      ],
+      "retrieved_evidence": [
+        "nice-ng136-chunk-040a4abac152",
+        "nice-ng136-chunk-1283a841351b",
+        "nice-ng136-chunk-1369dc7d2c36",
+        "nice-ng136-chunk-3a7884aef79a",
+        "nice-ng136-chunk-544ddd081e02"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared Chroma semantic retrieval, BM25, weighted hybrid fusion, and weighted reranked hybrid",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid_w0.70_reranked",
+      "case_id": "direct-type_2_diabetes-16",
+      "query": "What does NICE recommend about retinopathy?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f404c31161fb",
+        "nice-ng28-chunk-259b9ed24e9f",
+        "nice-ng28-chunk-031d666555a2",
+        "nice-ng28-chunk-dc8f0e314344"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-00c455c6146d",
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-238bc99629bf",
+        "nice-ng28-chunk-6f96ea238f4a",
+        "nice-ng28-chunk-b95affc1fb81"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared Chroma semantic retrieval, BM25, weighted hybrid fusion, and weighted reranked hybrid",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid_w0.80_reranked",
+      "case_id": "direct-hypertension-5",
+      "query": "What does NICE recommend about medication?",
+      "expected_evidence": [
+        "nice-ng136-chunk-9ef1f157b8be",
+        "nice-ng136-chunk-7fcfbde53822",
+        "nice-ng136-chunk-b452f8400286",
+        "nice-ng136-chunk-a1f5487f8dd1"
+      ],
+      "retrieved_evidence": [
+        "nice-ng136-chunk-040a4abac152",
+        "nice-ng136-chunk-1283a841351b",
+        "nice-ng136-chunk-1369dc7d2c36",
+        "nice-ng136-chunk-3a7884aef79a",
+        "nice-ng136-chunk-544ddd081e02"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared Chroma semantic retrieval, BM25, weighted hybrid fusion, and weighted reranked hybrid",
+      "result_after_fix": "Recorded for configuration selection"
+    },
+    {
+      "method": "hybrid_w0.80_reranked",
+      "case_id": "direct-type_2_diabetes-16",
+      "query": "What does NICE recommend about retinopathy?",
+      "expected_evidence": [
+        "nice-ng28-chunk-f404c31161fb",
+        "nice-ng28-chunk-259b9ed24e9f",
+        "nice-ng28-chunk-031d666555a2",
+        "nice-ng28-chunk-dc8f0e314344"
+      ],
+      "retrieved_evidence": [
+        "nice-ng28-chunk-00c455c6146d",
+        "nice-ng28-chunk-1a2eb2d91561",
+        "nice-ng28-chunk-238bc99629bf",
+        "nice-ng28-chunk-6f96ea238f4a",
+        "nice-ng28-chunk-b95affc1fb81"
+      ],
+      "failure_type": "direct",
+      "root_cause": "Gold evidence absent from top-5",
+      "fix_or_experiment": "Compared Chroma semantic retrieval, BM25, weighted hybrid fusion, and weighted reranked hybrid",
+      "result_after_fix": "Recorded for configuration selection"
+    }
+  ],
+  "dataset": "/home/ubuntu/work/AI_Hackathon_Project/clinical-rag/evaluation/datasets/clinical_queries.jsonl",
+  "gold_evidence_strategy": "All corpus chunks containing the exact direct-query phrase are relevant; complex cases use chunks containing at least two specified clinical concepts. This proxy must be replaced by clinician-reviewed labels before production use."
+}
