@@ -17,17 +17,8 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from src.api.schemas import HealthResponse, MetricsResponse, QueryRequest, QueryResponse
 from src.api.service import RAGService
-from src.config.settings import configured_cors_origins
 from src.config.settings import configured_cors_origins, configured_cors_origin_regex
 
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=list(configured_cors_origins()),
-    allow_origin_regex=configured_cors_origin_regex(),
-    allow_credentials=False,
-    allow_methods=["GET", "POST", "OPTIONS"],
-    allow_headers=["Content-Type", "X-Request-ID"],
-)
 ROOT = Path(__file__).resolve().parents[2]
 VERSION = "2.1.0"
 logger = logging.getLogger("clinical_rag.api")
@@ -40,6 +31,7 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=list(configured_cors_origins()),
+    allow_origin_regex=configured_cors_origin_regex(),
     allow_credentials=False,
     allow_methods=["GET", "POST", "OPTIONS"],
     allow_headers=["Content-Type", "X-Request-ID"],
